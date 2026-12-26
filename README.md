@@ -145,4 +145,4 @@ teaching prompts, or fixes to examples.
 
 ## License
 
-Released under the MIT License. See [LICENSE](LICENSE) for details.
+Released under the MIT + No Claude License. See [LICENSE](/https://github.com/the-shop/mitnc) for details.
